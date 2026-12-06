@@ -96,7 +96,7 @@ If you use **MarDockPrep** in your research, please cite:
 
 ```bibtex
 @software{emon2026mardockprep,
-  author       = {Emon, Mohammed},
+  author       = {Emon, Mohammed and Papakonstantinou, Eleni and Vlachakis, Dimitrios},
   title        = {{MarDockPrep: An Automated 14-Step Cheminformatics Pipeline for Preparing Complex Marine Chemical Libraries}},
   year         = {2026},
   version      = {1.0.0},
