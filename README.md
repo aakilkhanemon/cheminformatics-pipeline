@@ -1,6 +1,5 @@
 # Cheminformatics Pipeline for Marine Natural Product Libraries
 
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12+-blue.svg)
 ![RDKit 2026.03](https://img.shields.io/badge/RDKit-2026.03-orange.svg)
 
