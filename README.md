@@ -79,11 +79,11 @@ mardockprep/
 │   ├── builder_3d.py                 # Steps 9–14: ETKDGv3 embedding, charge/forcefield and RMSD pruning
 │   └── pipeline_runner.py            # Master CLI orchestrator (`python -m src.pipeline_runner`)
 ├── results/
-│   ├── figures/                      # Exported 600 DPI PNG/TIFF figures
-│   └── tables/                       # Step-by-step audit CSVs (Table 1 and Table 2)
+│   ├── figures/                      # Exported TIFF figures
+│   └── tables/                       # Step-by-step audit CSVs
 ├── CITATION.cff                      # Academic citation metadata
 ├── environment.yml                   # Reproducible Conda environment
-├── LICENSE                           # MIT License
+├── LICENSE                           # Strict License
 └── README.md                         # Repository documentation
 ```
 
